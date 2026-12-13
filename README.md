@@ -71,7 +71,7 @@ Click Below link:
 
 # Profile - User
 
-![image](https://github.com/grraghav120/expense-tracker/assets/96789493/dae4b7aa-e337-4584-803a-35cb064d1b5a)
+<img width="1463" height="875" alt="image" src="https://github.com/user-attachments/assets/0de3d968-fb9f-43ab-b04c-2c30acae297e" />
 
 Update info
 
