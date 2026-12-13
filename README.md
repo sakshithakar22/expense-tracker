@@ -75,7 +75,7 @@ Click Below link:
 
 Update info
 
-![image](https://github.com/grraghav120/expense-tracker/assets/96789493/eb86dded-17bf-4546-9e7f-b6493370fbea)
+<img width="1470" height="834" alt="image" src="https://github.com/user-attachments/assets/d845a206-8fbf-4789-abb8-46413398c0e4" />
 
 
 # Edit Expense
