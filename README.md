@@ -107,10 +107,6 @@ Update info
 # Logger
 ![image](https://github.com/grraghav120/expense-tracker/assets/96789493/7e37a242-533a-41fc-b418-430eb77f4746)
 
-# Database
-
-![image](https://github.com/grraghav120/expense-tracker/assets/96789493/b490db8a-d765-4506-af9c-31185646ad2d)
-
 
 
 ## Development server
