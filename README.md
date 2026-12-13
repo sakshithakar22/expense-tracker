@@ -1,5 +1,3 @@
-## Celebrating 300+ Active Users on Expense Tracker 🥳🎉🍾
-
 # ExpenseTracker
 - Implemented robust APIs using Express.js and Node.js, enabling smooth data retrieval and manipulation.
 - Ensured secure access to sensitive features by implementing user authentication and authorization mechanisms in this application.
@@ -26,7 +24,7 @@
 # Quick Acces 😏
 
 Click Below link:
-[Quick Access](https://expense-tracker-120.netlify.app/welcome?email=abc@gmail.com&pass=12345678&src=github)
+[Quick Access](https://expense-tracker-120.netlify.app/welcome)
 
 
 # How to Use 👥 (Features of Application)
